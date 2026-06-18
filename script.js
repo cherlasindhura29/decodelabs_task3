@@ -17,22 +17,22 @@ const quotes = [
 
 {
     text: "Your limitation—it's only your imagination.",
-    author: "Unknown"
+    author: "R.K Narayan"
 },
 
 {
     text: "Push yourself, because no one else is going to do it for you.",
-    author: "Unknown"
+    author: "George Orwell"
 },
 
 {
     text: "Great things never come from comfort zones.",
-    author: "Unknown"
+    author: "Jane Austen"
 },
 
 {
     text: "Don't stop when you're tired. Stop when you're done.",
-    author: "Unknown"
+    author: "J.K Rowling"
 }
 
 ];
